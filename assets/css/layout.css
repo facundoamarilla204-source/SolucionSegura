@@ -52,7 +52,7 @@
   }
 }
 
-.hero-section + .main-content {
+.hero-section+.main-content {
   padding-top: 0;
 }
 
@@ -108,7 +108,7 @@
   justify-content: center;
   position: relative;
   background-color: var(--hero-bg);
-  background-image: 
+  background-image:
     radial-gradient(ellipse 70% 60% at 85% 35%, rgba(2, 132, 199, 0.22), transparent 75%),
     radial-gradient(ellipse 50% 50% at 15% 85%, rgba(3, 105, 161, 0.12), transparent 70%);
   color: var(--color-text-inverse);
@@ -166,14 +166,79 @@
   text-align: left;
 }
 
-/* Identificador Territorial Sutil */
-.hero-kicker {
-  font-size: var(--font-size-xs);
-  font-weight: var(--font-weight-semibold);
+/* Identificador Institucional Discreto en Hero */
+.hero-institutional {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 8px;
+  margin-bottom: var(--space-2);
+  max-width: 100%;
+  white-space: nowrap;
+}
+
+.hero-institutional__label {
+  font-family: var(--font-family-base);
+  font-size: 0.65625rem; /* 10.5px */
+  font-weight: var(--font-weight-medium);
+  line-height: 1;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #7DD3FC;
-  margin-bottom: var(--space-2);
+  color: #BAE6FD;
+  opacity: 0.85;
+  flex-shrink: 0;
+}
+
+.hero-institutional__divider {
+  width: 1px;
+  height: 15px;
+  background-color: rgba(186, 230, 253, 0.28);
+  flex-shrink: 0;
+}
+
+.hero-institutional__logo {
+  display: block;
+  height: 19px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  opacity: 0.88;
+  flex-shrink: 1;
+}
+
+@media (max-width: 359px) {
+  .hero-institutional {
+    gap: 7px;
+  }
+
+  .hero-institutional__label {
+    font-size: 0.625rem; /* 10px */
+    letter-spacing: 0.06em;
+  }
+
+  .hero-institutional__logo {
+    height: 18px;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero-institutional {
+    gap: 10px;
+  }
+
+  .hero-institutional__label {
+    font-size: 0.71875rem; /* 11.5px */
+    letter-spacing: 0.09em;
+  }
+
+  .hero-institutional__divider {
+    height: 18px;
+  }
+
+  .hero-institutional__logo {
+    height: 23px;
+  }
 }
 
 /* Tipografía Principal */
@@ -336,14 +401,12 @@
   position: absolute;
   inset: 0;
   z-index: 2;
-  background: linear-gradient(
-    90deg,
-    rgba(6, 47, 102, 0.96) 0%,
-    rgba(6, 47, 102, 0.88) 42%,
-    rgba(6, 47, 102, 0.48) 64%,
-    rgba(6, 47, 102, 0.12) 82%,
-    rgba(4, 27, 59, 0.18) 100%
-  );
+  background: linear-gradient(90deg,
+      rgba(6, 47, 102, 0.96) 0%,
+      rgba(6, 47, 102, 0.88) 42%,
+      rgba(6, 47, 102, 0.48) 64%,
+      rgba(6, 47, 102, 0.12) 82%,
+      rgba(4, 27, 59, 0.18) 100%);
 }
 
 /* Móvil (< 768px): composición simplificada sin invadir ni estirar el contenido */
@@ -366,11 +429,9 @@
   }
 
   .hero-bg-scrim {
-    background: linear-gradient(
-      180deg,
-      rgba(6, 47, 102, 0.72) 0%,
-      rgba(6, 47, 102, 0.86) 100%
-    );
+    background: linear-gradient(180deg,
+        rgba(6, 47, 102, 0.72) 0%,
+        rgba(6, 47, 102, 0.86) 100%);
   }
 }
 
@@ -754,29 +815,57 @@
 }
 
 .site-footer__institutional {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  flex-wrap: wrap;
-  gap: var(--space-3) var(--space-4);
+  flex-wrap: nowrap;
+  gap: 8px;
   margin-bottom: var(--space-4);
+  max-width: 100%;
+}
+
+.site-footer__institutional-label {
+  font-family: var(--font-family-base);
+  font-size: 0.6875rem; /* 11px */
+  font-weight: var(--font-weight-medium);
+  line-height: 1.2;
+  color: #94A3B8;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.site-footer__institutional-divider {
+  width: 1px;
+  height: 14px;
+  background-color: rgba(148, 163, 184, 0.28);
+  flex-shrink: 0;
 }
 
 .site-footer__institutional-img {
   display: block;
-  height: 28px;
   width: auto;
-  max-width: 150px;
+  height: 19px;
   object-fit: contain;
-  opacity: 0.82;
   filter: brightness(0) invert(1);
+  opacity: 0.8;
+  flex-shrink: 1;
 }
 
-.site-footer__institutional-img--round {
-  height: 34px;
-  max-width: 56px;
-  border-radius: 50%;
-  filter: grayscale(1) brightness(1.15);
-  opacity: 0.72;
+@media (min-width: 768px) {
+  .site-footer__institutional {
+    gap: 10px;
+  }
+
+  .site-footer__institutional-label {
+    font-size: 0.75rem; /* 12px */
+  }
+
+  .site-footer__institutional-divider {
+    height: 16px;
+  }
+
+  .site-footer__institutional-img {
+    height: 22px;
+  }
 }
 
 .site-footer__contact {
@@ -853,7 +942,7 @@
   overflow: hidden;
 }
 
-.section-how-it-works > .container-desktop {
+.section-how-it-works>.container-desktop {
   position: relative;
   z-index: 1;
 }
@@ -1229,4 +1318,3 @@
   margin: 0;
   white-space: nowrap;
 }
-
