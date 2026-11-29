@@ -378,9 +378,6 @@ export function setupNavigation({ activePage = 'inicio', basePath = '' } = {}) {
 
       <!-- Barra Inferior -->
       <div class="site-footer__bottom">
-        <p class="site-footer__disclaimer">
-          Prototipo académico independiente. La referencia al Municipio de La Matanza simula una colaboración institucional y no implica convenio oficial ni integración municipal real.
-        </p>
         <div class="site-footer__bottom-meta">
           <nav class="site-footer__legal" aria-label="Información legal">
             <a href="${pages}terminos-condiciones.html" class="site-footer__link">Términos y condiciones</a>
