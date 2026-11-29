@@ -75,6 +75,9 @@
   --color-surface-light: #F1F5F9;       /* Superficie gris neutra clara */
   --color-surface-blue-soft: var(--color-brand-surface-blue); /* Superficie azul claro #EFF6FF */
   --color-surface-accent-subtle: var(--color-brand-sky-subtle);
+  --color-section-white: var(--color-brand-white);            /* Fondo blanco puro de secciones (#FFFFFF) */
+  --color-section-blue-soft: #EEF4FA;                         /* Fondo azul muy suave para bloque explicativo */
+  --color-section-blue-analytic: #EAF3FB;                     /* Fondo celeste grisáceo suave para bloque analítico */
 
   /* Bordes */
   --color-border: #E2E8F0;              /* Bordes nítidos de precisión */

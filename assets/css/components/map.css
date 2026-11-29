@@ -8,8 +8,7 @@
 /* Contenedor de la sección */
 .section-map-preview {
   width: 100%;
-  background-color: var(--color-surface-card);
-  border-top: 1px solid var(--color-border);
+  background-color: var(--color-section-white);
   padding-top: var(--space-12);
   padding-bottom: var(--space-16);
   position: relative;
